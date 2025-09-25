@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Speed Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>Typing Speed Challenge</header>
+
+  <!-- Login Section -->
+  <div id="loginSection">
+    <h3>Enter Your Name</h3>
+    <input type="text" id="username" placeholder="Your Name" />
+    <button id="loginBtn">Login</button>
+  </div>
+
+  <!-- Game Section (Hidden initially) -->
+  <div id="gameSection" style="display:none;">
+    <p id="welcome"></p>
+
+    <div id="controls">
+      <label>Difficulty:</label>
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium" selected>Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+
+      <label>Time:</label>
+      <select id="timeSelect">
+        <option value="30">30s</option>
+        <option value="60" selected>60s</option>
+        <option value="120">120s</option>
+      </select>
+
+      <button id="startBtn">Start Game</button>
+      <button id="logoutBtn">Logout</button>
+    </div>
+
+    <div id="stats">
+      <span id="timer">Time: 0</span> | 
+      <span id="score">Score: 0</span>
+    </div>
+
+    <div id="word"></div>
+    <input type="text" id="input" placeholder="Start typing..." disabled />
+
+    <div id="result"></div>
+
+    <div id="leaderboard">
+      <h3>Your Leaderboard (Top WPM)</h3>
+      <div id="scores"></div>
+    </div>
+
+    <div id="performance">
+      <h3>Recent Performance</h3>
+      <div id="recentGames"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
